@@ -14,6 +14,7 @@ APP_DIR="../task06-build-app/myapp"
 
 # 1. ВПИШИТЕ команду упаковки каталога myapp в архив $ART_NAME
 #    (вы делали это в задании 6):
+echo "$VERSION" > "$APP_DIR/VERSION"
 tar -czf "$ART_NAME" -C "$APP_DIR" .
 
 # 2. Загружаем и запоминаем HTTP-код ответа
